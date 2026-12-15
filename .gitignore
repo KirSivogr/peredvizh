@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+
+# PocketBase: бинарник, данные и собранный фронт
+pb/pocketbase
+pb/pocketbase.exe
+pb/pb_data/
+pb/pb_public/
+pb/CHANGELOG.md
+pb/LICENSE.md
+pb/*.zip
+
+.DS_Store
